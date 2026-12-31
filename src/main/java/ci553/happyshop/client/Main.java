@@ -12,6 +12,7 @@ import ci553.happyshop.client.warehouse.*;
 import ci553.happyshop.orderManagement.OrderHub;
 import ci553.happyshop.storageAccess.DatabaseRW;
 import ci553.happyshop.storageAccess.DatabaseRWCreator;
+import ci553.happyshop.utility.FontLoader;
 import javafx.application.Application;
 import javafx.stage.Stage;
 
@@ -47,6 +48,7 @@ public class Main extends Application {
      */
     @Override
     public void start(Stage window) {
+        FontLoader.loadFonts();   // load Comfortaa before any window opens
         startCustomerClient();
         startPickerClient();
         startOrderDashboard();
